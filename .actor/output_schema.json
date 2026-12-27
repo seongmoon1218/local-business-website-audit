@@ -1,0 +1,17 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Local Business Website Audit output",
+  "description": "Per-website audit records and lead scores (default dataset), plus a run summary in the default key-value store (SUMMARY).",
+  "properties": {
+    "dataset": {
+      "title": "Website audit & lead records (dataset)",
+      "description": "One item per website: SEO/mobile/security audit, public contacts & social profiles, 0-100 lead score and improvement opportunities.",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    },
+    "summary": {
+      "title": "Run summary (key-value store: SUMMARY)",
+      "description": "Totals for the run: audited/skipped/failed counts, charged events and free-tier usage.",
+      "template": "{{links.apiDefaultKeyValueStoreUrl}}/records/SUMMARY"
+    }
+  }
+}
