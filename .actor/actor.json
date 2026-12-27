@@ -14,5 +14,6 @@
   "minMemoryMbytes": 256,
   "maxMemoryMbytes": 1024,
   "defaultMemoryMbytes": 512,
-  "usesStandbyMode": false
+  "usesStandbyMode": false,
+  "output": "./output_schema.json"
 }
