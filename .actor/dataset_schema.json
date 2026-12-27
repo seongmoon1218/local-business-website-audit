@@ -3,7 +3,7 @@
   "title": "Local Business Website Audit result",
   "description": "One item per website: SEO/mobile/security audit, public business contacts and social profiles, 0-100 Lead Quality Score and sales-ready improvement opportunities.",
   "fields": {
-    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "$schema": "http://json-schema.org/draft-07/schema#",
     "title": "LocalBusinessWebsiteAuditItem",
     "type": "object",
     "properties": {
