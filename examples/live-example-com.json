@@ -1,0 +1,333 @@
+{
+  "url": "https://example.com/",
+  "finalUrl": "https://example.com/",
+  "domain": "example.com",
+  "auditStatus": "audited",
+  "ok": true,
+  "statusCode": 200,
+  "isHttps": true,
+  "responseTimeMs": 29,
+  "pageSizeBytes": 577,
+  "contentType": "text/html; charset=utf-8",
+  "title": "Example Domain",
+  "metaDescription": null,
+  "leadScore": 49,
+  "leadGrade": "D",
+  "websiteHealthScore": 62,
+  "leadSummary": "No public contact channel found. Top fixes: Write a meta description; Add LocalBusiness JSON-LD structured data; Add one clear H1 heading.",
+  "primaryEmail": null,
+  "primaryPhone": null,
+  "socialCount": 0,
+  "socialProfiles": [],
+  "topOpportunity": "Write a meta description",
+  "opportunityCount": 15,
+  "scoreBreakdown": {
+    "contactabilityScore": 0,
+    "opportunityScore": 40,
+    "baselineScore": 9,
+    "total": 49
+  },
+  "seo": {
+    "title": "Example Domain",
+    "titleLength": 14,
+    "metaDescription": "",
+    "metaDescriptionLength": 0,
+    "h1": [],
+    "h1Count": 0,
+    "viewport": "width=device-width,initial-scale=1",
+    "hasViewport": true,
+    "viewportResponsive": true,
+    "canonical": null,
+    "ogImage": null,
+    "ogTitle": null,
+    "ogDescription": null,
+    "twitterCard": null,
+    "lang": "en",
+    "metaRobots": null,
+    "noindex": false,
+    "jsonLd": {
+      "count": 0,
+      "validCount": 0,
+      "invalidCount": 0,
+      "types": [],
+      "hasLocalBusinessSchema": false,
+      "hasOrganizationSchema": false
+    },
+    "imagesCount": 0,
+    "imagesMissingAlt": 0,
+    "internalLinks": 0,
+    "externalLinks": 0
+  },
+  "security": {
+    "https": true,
+    "hsts": false,
+    "contentSecurityPolicy": false,
+    "xContentTypeOptions": false,
+    "xFrameOptions": false,
+    "referrerPolicy": false,
+    "server": "cloudflare"
+  },
+  "contacts": {
+    "emails": [],
+    "phones": [],
+    "socials": {
+      "instagram": [],
+      "facebook": [],
+      "linkedin": [],
+      "youtube": [],
+      "x": [],
+      "tiktok": []
+    },
+    "socialProfiles": [],
+    "socialCount": 0,
+    "hasContactForm": false,
+    "hasNewsletterForm": false,
+    "contactForms": 0,
+    "newsletterForms": 0
+  },
+  "robotsTxt": {
+    "url": "https://example.com/robots.txt",
+    "exists": false,
+    "statusCode": 404,
+    "allowsHomepage": true,
+    "matchedRule": null,
+    "sitemaps": []
+  },
+  "sitemap": {
+    "url": "https://example.com/sitemap.xml",
+    "exists": false,
+    "statusCode": 404,
+    "type": null,
+    "urlCount": 0
+  },
+  "pagesAudited": [
+    {
+      "url": "https://example.com/",
+      "role": "homepage",
+      "statusCode": 200,
+      "responseTimeMs": 29,
+      "ok": true
+    }
+  ],
+  "redirectChain": [],
+  "warnings": [
+    {
+      "code": "missing-meta-description",
+      "severity": "high",
+      "message": "Missing <meta name=\"description\">."
+    },
+    {
+      "code": "missing-h1",
+      "severity": "medium",
+      "message": "Missing <h1> heading."
+    },
+    {
+      "code": "missing-canonical",
+      "severity": "medium",
+      "message": "Missing canonical link."
+    },
+    {
+      "code": "missing-og-image",
+      "severity": "medium",
+      "message": "Missing og:image (social share preview)."
+    },
+    {
+      "code": "missing-json-ld",
+      "severity": "medium",
+      "message": "No JSON-LD structured data found."
+    },
+    {
+      "code": "missing-hsts",
+      "severity": "medium",
+      "message": "Strict-Transport-Security header not set."
+    },
+    {
+      "code": "missing-csp",
+      "severity": "low",
+      "message": "Content-Security-Policy header not set."
+    },
+    {
+      "code": "missing-x-content-type-options",
+      "severity": "low",
+      "message": "X-Content-Type-Options header not set."
+    },
+    {
+      "code": "no-email",
+      "severity": "high",
+      "message": "No public business email found."
+    },
+    {
+      "code": "no-phone",
+      "severity": "medium",
+      "message": "No public phone number found."
+    },
+    {
+      "code": "no-social",
+      "severity": "low",
+      "message": "No social profile links found."
+    },
+    {
+      "code": "no-contact-form",
+      "severity": "low",
+      "message": "No contact form found."
+    },
+    {
+      "code": "missing-robots-txt",
+      "severity": "low",
+      "message": "robots.txt not found."
+    },
+    {
+      "code": "missing-sitemap",
+      "severity": "low",
+      "message": "sitemap.xml not found."
+    },
+    {
+      "code": "no-contact-page",
+      "severity": "low",
+      "message": "No dedicated contact/about page link found."
+    }
+  ],
+  "opportunities": [
+    {
+      "code": "missing-meta-description",
+      "category": "seo",
+      "priority": "high",
+      "impact": 8,
+      "title": "Write a meta description",
+      "detail": "No meta description was found; Google writes its own snippet, which usually lowers click-through rate.",
+      "salesAngle": "No meta description — Google is inventing their search snippet; quick SEO copywriting win."
+    },
+    {
+      "code": "missing-json-ld",
+      "category": "seo",
+      "priority": "medium",
+      "impact": 8,
+      "title": "Add LocalBusiness JSON-LD structured data",
+      "detail": "No schema.org JSON-LD found. LocalBusiness markup (name, address, phone, hours) feeds Google rich results, local ranking signals and AI answer engines.",
+      "salesAngle": "No structured data: pitch LocalBusiness schema + Google Business Profile alignment."
+    },
+    {
+      "code": "missing-h1",
+      "category": "seo",
+      "priority": "medium",
+      "impact": 6,
+      "title": "Add one clear H1 heading",
+      "detail": "No H1 heading was found, weakening the page topic for search engines and screen readers.",
+      "salesAngle": "Headline structure is missing — on-page SEO/content cleanup."
+    },
+    {
+      "code": "no-email",
+      "category": "conversion",
+      "priority": "medium",
+      "impact": 5,
+      "title": "Add a visible business email address",
+      "detail": "No public email was found on the homepage or contact pages; visitors and B2B buyers have fewer ways to reach the business.",
+      "salesAngle": "No email visible — pitch a contact-path/conversion fix (reach this lead by phone or social)."
+    },
+    {
+      "code": "missing-canonical",
+      "category": "seo",
+      "priority": "medium",
+      "impact": 4,
+      "title": "Add a canonical link",
+      "detail": "No rel=\"canonical\" link; duplicate URLs (http/https, www, tracking parameters) can split ranking signals.",
+      "salesAngle": "Duplicate-content risk (no canonical) — technical SEO cleanup."
+    },
+    {
+      "code": "missing-og-image",
+      "category": "social",
+      "priority": "medium",
+      "impact": 4,
+      "title": "Add an og:image for link previews",
+      "detail": "No og:image meta tag; shared links on social and messaging apps show a blank preview.",
+      "salesAngle": "Links share with no image — social preview / Open Graph setup."
+    },
+    {
+      "code": "missing-hsts",
+      "category": "security",
+      "priority": "medium",
+      "impact": 4,
+      "title": "Enable HSTS (Strict-Transport-Security)",
+      "detail": "HTTPS is on, but without HSTS the first visit can still be downgraded to HTTP.",
+      "salesAngle": "HTTPS without HSTS — small security hardening add-on."
+    },
+    {
+      "code": "no-phone",
+      "category": "conversion",
+      "priority": "medium",
+      "impact": 4,
+      "title": "Show a clickable phone number (tel: link)",
+      "detail": "No phone number was found on the site; phone calls are the top conversion for local businesses.",
+      "salesAngle": "No phone number visible — conversion / click-to-call pitch."
+    },
+    {
+      "code": "no-social",
+      "category": "social",
+      "priority": "low",
+      "impact": 3,
+      "title": "Link social profiles from the website",
+      "detail": "No Instagram, Facebook, LinkedIn, YouTube, X or TikTok profile links were found.",
+      "salesAngle": "No social links — social media management add-on."
+    },
+    {
+      "code": "no-contact-form",
+      "category": "conversion",
+      "priority": "low",
+      "impact": 3,
+      "title": "Add a contact form",
+      "detail": "No contact form was found on the homepage or contact pages.",
+      "salesAngle": "No contact form — lead-capture conversion fix."
+    },
+    {
+      "code": "missing-sitemap",
+      "category": "seo",
+      "priority": "low",
+      "impact": 3,
+      "title": "Publish a sitemap.xml",
+      "detail": "No sitemap.xml found; search engines have a harder time discovering all pages.",
+      "salesAngle": "No sitemap — quick technical SEO deliverable."
+    },
+    {
+      "code": "missing-csp",
+      "category": "security",
+      "priority": "low",
+      "impact": 2,
+      "title": "Add a Content-Security-Policy header",
+      "detail": "No CSP header; adding one reduces script-injection and ad-script abuse risk.",
+      "salesAngle": "No security headers — bundle with a security hardening package."
+    },
+    {
+      "code": "missing-robots-txt",
+      "category": "seo",
+      "priority": "low",
+      "impact": 2,
+      "title": "Add a robots.txt with a sitemap reference",
+      "detail": "No robots.txt found; the site cannot point crawlers to its sitemap or control crawling.",
+      "salesAngle": "No robots.txt — tiny technical SEO fix."
+    },
+    {
+      "code": "no-contact-page",
+      "category": "conversion",
+      "priority": "low",
+      "impact": 2,
+      "title": "Add a dedicated contact page",
+      "detail": "No contact/about page was linked from the homepage.",
+      "salesAngle": "No contact page — small conversion/structure improvement."
+    },
+    {
+      "code": "missing-x-content-type-options",
+      "category": "security",
+      "priority": "low",
+      "impact": 1,
+      "title": "Add X-Content-Type-Options: nosniff",
+      "detail": "Browsers may MIME-sniff responses without this header.",
+      "salesAngle": "Basic security header missing — tiny add-on to a security package."
+    }
+  ],
+  "error": null,
+  "skipped": false,
+  "skipReason": null,
+  "chargeable": true,
+  "auditedAt": "2026-12-27T05:29:48.106Z",
+  "actorVersion": "0.1.0"
+}

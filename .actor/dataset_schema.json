@@ -1,0 +1,282 @@
+{
+  "actorSpecification": 1,
+  "title": "Local Business Website Audit result",
+  "description": "One item per website: SEO/mobile/security audit, public business contacts and social profiles, 0-100 Lead Quality Score and sales-ready improvement opportunities.",
+  "fields": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "title": "LocalBusinessWebsiteAuditItem",
+    "type": "object",
+    "properties": {
+      "url": { "type": "string", "title": "Input URL", "description": "The website URL as submitted (normalized).", "example": "https://example.com" },
+      "finalUrl": { "type": ["string", "null"], "title": "Final URL", "description": "Final URL after redirects.", "example": "https://example.com" },
+      "domain": { "type": ["string", "null"], "title": "Domain", "description": "Hostname of the audited site.", "example": "example.com" },
+      "auditStatus": { "type": "string", "title": "Audit status", "enum": ["audited", "skipped", "error"], "description": "audited = a scored record was produced (charged); skipped = robots.txt disallowed (free); error = unreachable/blocked (free).", "example": "audited" },
+      "ok": { "type": "boolean", "title": "HTTP OK", "description": "True when the homepage returned an HTTP 2xx status.", "example": true },
+      "statusCode": { "type": ["integer", "null"], "title": "Status code", "description": "Final HTTP status code of the homepage.", "example": 200 },
+      "isHttps": { "type": "boolean", "title": "HTTPS", "description": "Whether the final URL is served over HTTPS.", "example": true },
+      "responseTimeMs": { "type": ["integer", "null"], "title": "Response time (ms)", "description": "Time to fetch the homepage (all redirects included), in milliseconds.", "example": 412 },
+      "pageSizeBytes": { "type": ["integer", "null"], "title": "Page size (bytes)", "description": "Decompressed homepage size kept for analysis (capped by maxResponseKb).", "example": 48213 },
+      "contentType": { "type": ["string", "null"], "title": "Content-Type", "description": "Content-Type header of the homepage.", "example": "text/html; charset=utf-8" },
+      "title": { "type": ["string", "null"], "title": "Title", "description": "Homepage <title> text.", "example": "Kim Dental Clinic — Family Dentist in Uiwang" },
+      "metaDescription": { "type": ["string", "null"], "title": "Meta description", "description": "Homepage meta description.", "example": "Family and cosmetic dentistry in Uiwang." },
+      "leadScore": { "type": "integer", "title": "Lead score", "minimum": 0, "maximum": 100, "description": "Lead Quality Score 0-100 = contactability (max 50) + opportunity (max 40) + baseline (max 10).", "example": 71 },
+      "leadGrade": { "type": "string", "title": "Lead grade", "enum": ["A", "B", "C", "D", "F"], "description": "Lead grade: A>=80, B>=65, C>=50, D>=30, F<30.", "example": "B" },
+      "websiteHealthScore": { "type": ["integer", "null"], "title": "Website health score", "minimum": 0, "maximum": 100, "description": "Technical/SEO/security health of the website: 100 minus issue penalties.", "example": 88 },
+      "leadSummary": { "type": ["string", "null"], "title": "Lead summary", "description": "One-line outreach summary: how to reach the business + top fixes to pitch.", "example": "Reachable via email (hello@kimdental.co.kr), phone (+82315550100), 3 social profile(s), contact form. Top fixes: Move the site to HTTPS." },
+      "primaryEmail": { "type": ["string", "null"], "title": "Primary email", "description": "Best public business email found.", "example": "hello@kimdental.co.kr" },
+      "primaryPhone": { "type": ["string", "null"], "title": "Primary phone", "description": "Best public phone number found (digits; leading + for international).", "example": "+82315550100" },
+      "socialCount": { "type": "integer", "title": "Social profile count", "description": "Number of social profile links found.", "example": 3 },
+      "socialProfiles": { "type": "array", "title": "Social profiles", "items": { "type": "string" }, "description": "Canonical social profile URLs found on the site.", "example": ["https://instagram.com/kimdental_clinic"] },
+      "topOpportunity": { "type": ["string", "null"], "title": "Top opportunity", "description": "Title of the highest-impact improvement opportunity.", "example": "Move the site to HTTPS" },
+      "opportunityCount": { "type": "integer", "title": "Opportunity count", "description": "Number of improvement opportunities found.", "example": 1 },
+      "scoreBreakdown": {
+        "type": "object",
+        "title": "Score breakdown",
+        "description": "How the Lead Quality Score was computed.",
+        "properties": {
+          "contactabilityScore": { "type": "integer", "description": "0-50: public channels available (email, phone, socials, contact form, contact page)." },
+          "opportunityScore": { "type": "integer", "description": "0-40: sum of opportunity impacts, capped." },
+          "baselineScore": { "type": "integer", "description": "0-10: live 2xx, HTTPS, title, H1, fast response." },
+          "total": { "type": "integer", "description": "leadScore = contactability + opportunity + baseline." }
+        },
+        "example": { "contactabilityScore": 50, "opportunityScore": 14, "baselineScore": 7, "total": 71 }
+      },
+      "seo": {
+        "type": ["object", "null"],
+        "title": "SEO & technical audit",
+        "description": "Title, meta description, headings, viewport, canonical, Open Graph, JSON-LD, robots meta, images and links.",
+        "properties": {
+          "title": { "type": "string" },
+          "titleLength": { "type": "integer" },
+          "metaDescription": { "type": "string" },
+          "metaDescriptionLength": { "type": "integer" },
+          "h1": { "type": "array", "items": { "type": "string" }, "description": "H1 heading texts on the homepage." },
+          "h1Count": { "type": "integer" },
+          "viewport": { "type": ["string", "null"], "description": "Content of <meta name=viewport>, or null." },
+          "hasViewport": { "type": "boolean" },
+          "viewportResponsive": { "type": "boolean", "description": "True when the viewport tag includes width=device-width." },
+          "canonical": { "type": ["string", "null"], "description": "Absolute rel=canonical URL." },
+          "ogImage": { "type": ["string", "null"], "description": "Absolute og:image URL." },
+          "ogTitle": { "type": ["string", "null"] },
+          "ogDescription": { "type": ["string", "null"] },
+          "twitterCard": { "type": ["string", "null"] },
+          "lang": { "type": ["string", "null"], "description": "<html lang> value." },
+          "metaRobots": { "type": ["string", "null"] },
+          "noindex": { "type": "boolean", "description": "True when meta robots or X-Robots-Tag contains noindex." },
+          "jsonLd": {
+            "type": "object",
+            "description": "JSON-LD summary: count, validCount, invalidCount, types[], hasLocalBusinessSchema, hasOrganizationSchema.",
+            "properties": {
+              "count": { "type": "integer" },
+              "validCount": { "type": "integer" },
+              "invalidCount": { "type": "integer" },
+              "types": { "type": "array", "items": { "type": "string" } },
+              "hasLocalBusinessSchema": { "type": "boolean" },
+              "hasOrganizationSchema": { "type": "boolean" }
+            }
+          },
+          "imagesCount": { "type": "integer" },
+          "imagesMissingAlt": { "type": "integer" },
+          "internalLinks": { "type": "integer" },
+          "externalLinks": { "type": "integer" }
+        }
+      },
+      "security": {
+        "type": ["object", "null"],
+        "title": "Security",
+        "description": "HTTPS and presence of common security headers.",
+        "properties": {
+          "https": { "type": "boolean" },
+          "hsts": { "type": "boolean", "description": "Strict-Transport-Security header present." },
+          "contentSecurityPolicy": { "type": "boolean" },
+          "xContentTypeOptions": { "type": "boolean" },
+          "xFrameOptions": { "type": "boolean" },
+          "referrerPolicy": { "type": "boolean" },
+          "server": { "type": ["string", "null"] }
+        }
+      },
+      "contacts": {
+        "type": ["object", "null"],
+        "title": "Public business contacts",
+        "description": "Publicly published business contact data (emails, phones, socials, contact forms).",
+        "properties": {
+          "emails": { "type": "array", "items": { "type": "string" }, "description": "Deduplicated, filtered public emails (mailto, JSON-LD, visible text)." },
+          "phones": { "type": "array", "items": { "type": "string" }, "description": "Normalized phone numbers (digits; leading + for international)." },
+          "socials": {
+            "type": "object",
+            "description": "Profile URLs per platform: instagram, facebook, linkedin, youtube, x, tiktok.",
+            "properties": {
+              "instagram": { "type": "array", "items": { "type": "string" } },
+              "facebook": { "type": "array", "items": { "type": "string" } },
+              "linkedin": { "type": "array", "items": { "type": "string" } },
+              "youtube": { "type": "array", "items": { "type": "string" } },
+              "x": { "type": "array", "items": { "type": "string" } },
+              "tiktok": { "type": "array", "items": { "type": "string" } }
+            }
+          },
+          "socialProfiles": { "type": "array", "items": { "type": "string" }, "description": "All social profile URLs flattened." },
+          "socialCount": { "type": "integer" },
+          "hasContactForm": { "type": "boolean" },
+          "hasNewsletterForm": { "type": "boolean" },
+          "contactForms": { "type": "integer" },
+          "newsletterForms": { "type": "integer" }
+        }
+      },
+      "robotsTxt": {
+        "type": ["object", "null"],
+        "title": "robots.txt",
+        "description": "robots.txt check: existence, status, whether the homepage is allowed, matched rule and sitemap declarations.",
+        "properties": {
+          "url": { "type": "string" },
+          "exists": { "type": "boolean" },
+          "statusCode": { "type": ["integer", "null"] },
+          "allowsHomepage": { "type": "boolean" },
+          "matchedRule": { "type": ["string", "null"] },
+          "sitemaps": { "type": "array", "items": { "type": "string" } }
+        }
+      },
+      "sitemap": {
+        "type": ["object", "null"],
+        "title": "Sitemap",
+        "description": "sitemap.xml check: existence, type (urlset or sitemapindex) and URL count.",
+        "properties": {
+          "url": { "type": "string" },
+          "exists": { "type": "boolean" },
+          "statusCode": { "type": ["integer", "null"] },
+          "type": { "type": ["string", "null"] },
+          "urlCount": { "type": "integer" }
+        }
+      },
+      "pagesAudited": {
+        "type": "array",
+        "title": "Pages audited",
+        "description": "Pages fetched for this site: { url, role: homepage|contact, statusCode, responseTimeMs, ok }.",
+        "items": { "type": "object" }
+      },
+      "redirectChain": {
+        "type": "array",
+        "title": "Redirect chain",
+        "description": "Redirects followed: [{ from, to, statusCode }].",
+        "items": { "type": "object" }
+      },
+      "warnings": {
+        "type": "array",
+        "title": "Warnings",
+        "description": "Technical warnings: [{ code, severity: high|medium|low, message }].",
+        "items": {
+          "type": "object",
+          "properties": {
+            "code": { "type": "string" },
+            "severity": { "type": "string", "enum": ["high", "medium", "low"] },
+            "message": { "type": "string" }
+          }
+        }
+      },
+      "opportunities": {
+        "type": "array",
+        "title": "Improvement opportunities",
+        "description": "Sales-ready improvements sorted by impact: [{ code, category, priority, impact, title, detail, salesAngle }].",
+        "items": {
+          "type": "object",
+          "properties": {
+            "code": { "type": "string" },
+            "category": { "type": "string" },
+            "priority": { "type": "string", "enum": ["high", "medium", "low"] },
+            "impact": { "type": "integer" },
+            "title": { "type": "string" },
+            "detail": { "type": "string" },
+            "salesAngle": { "type": "string" }
+          }
+        }
+      },
+      "error": {
+        "type": ["object", "null"],
+        "title": "Error",
+        "description": "Error details for auditStatus=error. Codes: SSRF_BLOCKED, TIMEOUT, DNS_ERROR, NETWORK_ERROR, TOO_MANY_REDIRECTS, INVALID_URL, BLOCKED_PROTOCOL.",
+        "properties": {
+          "code": { "type": "string" },
+          "message": { "type": "string" }
+        }
+      },
+      "skipped": { "type": "boolean", "title": "Skipped", "description": "True when skipped because robots.txt disallows crawling." },
+      "skipReason": { "type": ["string", "null"], "title": "Skip reason", "description": "Reason for skipping (robots_disallowed)." },
+      "chargeable": { "type": "boolean", "title": "Chargeable", "description": "True when the site-audited event was (or is eligible to be) charged." },
+      "auditedAt": { "type": "string", "title": "Audited at", "format": "date-time", "description": "ISO timestamp of the audit." },
+      "actorVersion": { "type": "string", "title": "Actor version", "description": "Version of this Actor that produced the record." }
+    }
+  },
+  "views": {
+    "leads": {
+      "title": "Leads",
+      "description": "One row per website, sorted by lead score: how to reach the business and the top fix to pitch.",
+      "transformation": {
+        "fields": [
+          "leadScore",
+          "leadGrade",
+          "url",
+          "statusCode",
+          "primaryEmail",
+          "primaryPhone",
+          "socialCount",
+          "opportunityCount",
+          "topOpportunity",
+          "websiteHealthScore",
+          "responseTimeMs"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "leadScore": { "label": "Lead score", "format": "number" },
+          "url": { "label": "Website", "format": "link" },
+          "primaryEmail": { "label": "Email", "format": "text" },
+          "primaryPhone": { "label": "Phone", "format": "text" }
+        }
+      }
+    },
+    "contacts": {
+      "title": "Contacts & Social",
+      "description": "Public business emails, phones, social profiles, contact forms and the one-line outreach summary.",
+      "transformation": {
+        "fields": [
+          "url",
+          "primaryEmail",
+          "primaryPhone",
+          "socialProfiles",
+          "contacts",
+          "leadSummary",
+          "pagesAudited"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "url": { "label": "Website", "format": "link" }
+        }
+      }
+    },
+    "issues": {
+      "title": "Issues & Opportunities",
+      "description": "Technical audit details, warnings and sales-ready opportunities.",
+      "transformation": {
+        "fields": [
+          "leadScore",
+          "url",
+          "websiteHealthScore",
+          "topOpportunity",
+          "opportunities",
+          "warnings",
+          "seo",
+          "security"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "url": { "label": "Website", "format": "link" },
+          "leadScore": { "label": "Lead score", "format": "number" }
+        }
+      }
+    }
+  }
+}

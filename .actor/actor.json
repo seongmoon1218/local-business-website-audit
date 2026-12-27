@@ -1,0 +1,18 @@
+{
+  "actorSpecification": 1,
+  "name": "local-business-website-audit",
+  "title": "Local Business Website Audit + Contact & Social Lead Qualifier",
+  "description": "Audit local business websites for SEO, mobile, security and contactability issues. Extract public business emails, phones and social profiles, and get a 0-100 lead score with concrete improvement opportunities. No Google scraping, no proxies, no API keys; SSRF-safe and robots.txt-friendly.",
+  "version": "0.1",
+  "buildTag": "latest",
+  "dockerfile": "../Dockerfile",
+  "readme": "../README.md",
+  "input": "./input_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "minMemoryMbytes": 256,
+  "maxMemoryMbytes": 1024,
+  "defaultMemoryMbytes": 512,
+  "usesStandbyMode": false
+}

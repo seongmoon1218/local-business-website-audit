@@ -1,0 +1,1429 @@
+[
+  {
+    "url": "http://127.0.0.1:45053/good",
+    "finalUrl": "http://127.0.0.1:45053/good",
+    "domain": "127.0.0.1",
+    "auditStatus": "audited",
+    "ok": true,
+    "statusCode": 200,
+    "isHttps": false,
+    "responseTimeMs": 1,
+    "pageSizeBytes": 1714,
+    "contentType": "text/html; charset=utf-8",
+    "title": "Kim Dental Clinic — Family Dentist in Uiwang",
+    "metaDescription": "Family and cosmetic dentistry in Uiwang: implants, braces and same-day appointments. Book online today.",
+    "leadScore": 71,
+    "leadGrade": "B",
+    "websiteHealthScore": 88,
+    "leadSummary": "Reachable via email (hello@kimdental.co.kr), phone (+82315550100), 3 social profile(s), contact form. Top fixes: Move the site to HTTPS.",
+    "primaryEmail": "hello@kimdental.co.kr",
+    "primaryPhone": "+82315550100",
+    "socialCount": 3,
+    "socialProfiles": [
+      "https://instagram.com/kimdental_clinic",
+      "https://facebook.com/kimdentalclinic",
+      "https://linkedin.com/company/kim-dental-clinic"
+    ],
+    "topOpportunity": "Move the site to HTTPS",
+    "opportunityCount": 1,
+    "scoreBreakdown": {
+      "contactabilityScore": 50,
+      "opportunityScore": 14,
+      "baselineScore": 7,
+      "total": 71
+    },
+    "seo": {
+      "title": "Kim Dental Clinic — Family Dentist in Uiwang",
+      "titleLength": 44,
+      "metaDescription": "Family and cosmetic dentistry in Uiwang: implants, braces and same-day appointments. Book online today.",
+      "metaDescriptionLength": 103,
+      "h1": [
+        "Family Dentistry in Uiwang"
+      ],
+      "h1Count": 1,
+      "viewport": "width=device-width, initial-scale=1",
+      "hasViewport": true,
+      "viewportResponsive": true,
+      "canonical": "http://127.0.0.1:45053/good",
+      "ogImage": "http://127.0.0.1:45053/img/clinic.jpg",
+      "ogTitle": "Kim Dental Clinic",
+      "ogDescription": "Family dentist in Uiwang",
+      "twitterCard": "summary_large_image",
+      "lang": "en",
+      "metaRobots": null,
+      "noindex": false,
+      "jsonLd": {
+        "count": 1,
+        "validCount": 1,
+        "invalidCount": 0,
+        "types": [
+          "Dentist",
+          "PostalAddress"
+        ],
+        "hasLocalBusinessSchema": true,
+        "hasOrganizationSchema": false
+      },
+      "imagesCount": 1,
+      "imagesMissingAlt": 0,
+      "internalLinks": 1,
+      "externalLinks": 3
+    },
+    "security": {
+      "https": false,
+      "hsts": true,
+      "contentSecurityPolicy": true,
+      "xContentTypeOptions": true,
+      "xFrameOptions": true,
+      "referrerPolicy": true,
+      "server": null
+    },
+    "contacts": {
+      "emails": [
+        "hello@kimdental.co.kr",
+        "contact@kimdental.co.kr"
+      ],
+      "phones": [
+        "+82315550100",
+        "0315550100",
+        "0315550199"
+      ],
+      "socials": {
+        "instagram": [
+          "https://instagram.com/kimdental_clinic"
+        ],
+        "facebook": [
+          "https://facebook.com/kimdentalclinic"
+        ],
+        "linkedin": [
+          "https://linkedin.com/company/kim-dental-clinic"
+        ],
+        "youtube": [],
+        "x": [],
+        "tiktok": []
+      },
+      "socialProfiles": [
+        "https://instagram.com/kimdental_clinic",
+        "https://facebook.com/kimdentalclinic",
+        "https://linkedin.com/company/kim-dental-clinic"
+      ],
+      "socialCount": 3,
+      "hasContactForm": true,
+      "hasNewsletterForm": false,
+      "contactForms": 1,
+      "newsletterForms": 0
+    },
+    "robotsTxt": {
+      "url": "http://127.0.0.1:45053/robots.txt",
+      "exists": true,
+      "statusCode": 200,
+      "allowsHomepage": true,
+      "matchedRule": "Allow: /",
+      "sitemaps": [
+        "http://127.0.0.1:45053/sitemap.xml"
+      ]
+    },
+    "sitemap": {
+      "url": "http://127.0.0.1:45053/sitemap.xml",
+      "exists": true,
+      "statusCode": 200,
+      "type": "urlset",
+      "urlCount": 3
+    },
+    "pagesAudited": [
+      {
+        "url": "http://127.0.0.1:45053/good",
+        "role": "homepage",
+        "statusCode": 200,
+        "responseTimeMs": 1,
+        "ok": true
+      },
+      {
+        "url": "http://127.0.0.1:45053/good/contact",
+        "role": "contact",
+        "statusCode": 200,
+        "responseTimeMs": 17,
+        "ok": true
+      }
+    ],
+    "redirectChain": [],
+    "warnings": [
+      {
+        "code": "no-https",
+        "severity": "high",
+        "message": "Site is served over plain HTTP (no TLS)."
+      }
+    ],
+    "opportunities": [
+      {
+        "code": "no-https",
+        "category": "security",
+        "priority": "high",
+        "impact": 14,
+        "title": "Move the site to HTTPS",
+        "detail": "The homepage is served over plain HTTP. Browsers show a \"Not secure\" warning and HTTPS is a confirmed ranking signal.",
+        "salesAngle": "No HTTPS: browsers flag the site as \"Not secure\" — offer an SSL install + 301 redirect migration."
+      }
+    ],
+    "error": null,
+    "skipped": false,
+    "skipReason": null,
+    "chargeable": true,
+    "auditedAt": "2026-12-27T05:29:48.709Z",
+    "actorVersion": "0.1.0"
+  },
+  {
+    "url": "http://127.0.0.1:45053/rich",
+    "finalUrl": "http://127.0.0.1:45053/rich",
+    "domain": "127.0.0.1",
+    "auditStatus": "audited",
+    "ok": true,
+    "statusCode": 200,
+    "isHttps": false,
+    "responseTimeMs": 18,
+    "pageSizeBytes": 2232,
+    "contentType": "text/html; charset=utf-8",
+    "title": "Rich Biz — Industrial Supply in Busan",
+    "metaDescription": "Industrial tools and safety supplies delivered across Korea.",
+    "leadScore": 76,
+    "leadGrade": "B",
+    "websiteHealthScore": 85,
+    "leadSummary": "Reachable via email (info@richbiz.com), phone (+14155550132), 6 social profile(s), contact form. Top fixes: Move the site to HTTPS; Add a LocalBusiness type with address, phone and hours.",
+    "primaryEmail": "info@richbiz.com",
+    "primaryPhone": "+14155550132",
+    "socialCount": 6,
+    "socialProfiles": [
+      "https://instagram.com/richbiz",
+      "https://facebook.com/richbiz",
+      "https://linkedin.com/company/rich-biz",
+      "https://youtube.com/@richbiz",
+      "https://x.com/richbiz",
+      "https://tiktok.com/@richbiz"
+    ],
+    "topOpportunity": "Move the site to HTTPS",
+    "opportunityCount": 2,
+    "scoreBreakdown": {
+      "contactabilityScore": 50,
+      "opportunityScore": 19,
+      "baselineScore": 7,
+      "total": 76
+    },
+    "seo": {
+      "title": "Rich Biz — Industrial Supply in Busan",
+      "titleLength": 37,
+      "metaDescription": "Industrial tools and safety supplies delivered across Korea.",
+      "metaDescriptionLength": 60,
+      "h1": [
+        "Industrial supply since 1998"
+      ],
+      "h1Count": 1,
+      "viewport": "width=device-width, initial-scale=1",
+      "hasViewport": true,
+      "viewportResponsive": true,
+      "canonical": "http://127.0.0.1:45053/rich",
+      "ogImage": "http://127.0.0.1:45053/rich/og.png",
+      "ogTitle": null,
+      "ogDescription": null,
+      "twitterCard": null,
+      "lang": "en",
+      "metaRobots": null,
+      "noindex": false,
+      "jsonLd": {
+        "count": 1,
+        "validCount": 1,
+        "invalidCount": 0,
+        "types": [
+          "Organization"
+        ],
+        "hasLocalBusinessSchema": false,
+        "hasOrganizationSchema": true
+      },
+      "imagesCount": 0,
+      "imagesMissingAlt": 0,
+      "internalLinks": 1,
+      "externalLinks": 10
+    },
+    "security": {
+      "https": false,
+      "hsts": true,
+      "contentSecurityPolicy": true,
+      "xContentTypeOptions": true,
+      "xFrameOptions": true,
+      "referrerPolicy": true,
+      "server": null
+    },
+    "contacts": {
+      "emails": [
+        "info@richbiz.com",
+        "sales@richbiz.com",
+        "support@richbiz.com",
+        "owner@richbiz.co.kr",
+        "press@richbiz.com"
+      ],
+      "phones": [
+        "+14155550132",
+        "0212345678",
+        "+442079460958",
+        "0317778888",
+        "15884321",
+        "4155550199",
+        "0317778000",
+        "01022223333"
+      ],
+      "socials": {
+        "instagram": [
+          "https://instagram.com/richbiz"
+        ],
+        "facebook": [
+          "https://facebook.com/richbiz"
+        ],
+        "linkedin": [
+          "https://linkedin.com/company/rich-biz"
+        ],
+        "youtube": [
+          "https://youtube.com/@richbiz"
+        ],
+        "x": [
+          "https://x.com/richbiz"
+        ],
+        "tiktok": [
+          "https://tiktok.com/@richbiz"
+        ]
+      },
+      "socialProfiles": [
+        "https://instagram.com/richbiz",
+        "https://facebook.com/richbiz",
+        "https://linkedin.com/company/rich-biz",
+        "https://youtube.com/@richbiz",
+        "https://x.com/richbiz",
+        "https://tiktok.com/@richbiz"
+      ],
+      "socialCount": 6,
+      "hasContactForm": true,
+      "hasNewsletterForm": true,
+      "contactForms": 1,
+      "newsletterForms": 1
+    },
+    "robotsTxt": {
+      "url": "http://127.0.0.1:45053/robots.txt",
+      "exists": true,
+      "statusCode": 200,
+      "allowsHomepage": true,
+      "matchedRule": "Allow: /",
+      "sitemaps": [
+        "http://127.0.0.1:45053/sitemap.xml"
+      ]
+    },
+    "sitemap": {
+      "url": "http://127.0.0.1:45053/sitemap.xml",
+      "exists": true,
+      "statusCode": 200,
+      "type": "urlset",
+      "urlCount": 3
+    },
+    "pagesAudited": [
+      {
+        "url": "http://127.0.0.1:45053/rich",
+        "role": "homepage",
+        "statusCode": 200,
+        "responseTimeMs": 18,
+        "ok": true
+      },
+      {
+        "url": "http://127.0.0.1:45053/rich/contact-us",
+        "role": "contact",
+        "statusCode": 200,
+        "responseTimeMs": 16,
+        "ok": true
+      }
+    ],
+    "redirectChain": [],
+    "warnings": [
+      {
+        "code": "no-https",
+        "severity": "high",
+        "message": "Site is served over plain HTTP (no TLS)."
+      },
+      {
+        "code": "no-local-business-schema",
+        "severity": "low",
+        "message": "JSON-LD found (Organization) but no LocalBusiness type."
+      }
+    ],
+    "opportunities": [
+      {
+        "code": "no-https",
+        "category": "security",
+        "priority": "high",
+        "impact": 14,
+        "title": "Move the site to HTTPS",
+        "detail": "The homepage is served over plain HTTP. Browsers show a \"Not secure\" warning and HTTPS is a confirmed ranking signal.",
+        "salesAngle": "No HTTPS: browsers flag the site as \"Not secure\" — offer an SSL install + 301 redirect migration."
+      },
+      {
+        "code": "no-local-business-schema",
+        "category": "seo",
+        "priority": "medium",
+        "impact": 5,
+        "title": "Add a LocalBusiness type with address, phone and hours",
+        "detail": "Structured data exists (Organization) but does not describe the local business itself.",
+        "salesAngle": "Structured data exists but misses LocalBusiness details — small upgrade, strong local SEO payoff."
+      }
+    ],
+    "error": null,
+    "skipped": false,
+    "skipReason": null,
+    "chargeable": true,
+    "auditedAt": "2026-12-27T05:29:48.710Z",
+    "actorVersion": "0.1.0"
+  },
+  {
+    "url": "http://127.0.0.1:36809/poor",
+    "finalUrl": "http://127.0.0.1:36809/poor",
+    "domain": "127.0.0.1",
+    "auditStatus": "audited",
+    "ok": true,
+    "statusCode": 200,
+    "isHttps": false,
+    "responseTimeMs": 2,
+    "pageSizeBytes": 221,
+    "contentType": "text/html; charset=utf-8",
+    "title": null,
+    "metaDescription": null,
+    "leadScore": 46,
+    "leadGrade": "D",
+    "websiteHealthScore": 29,
+    "leadSummary": "No public contact channel found. Top fixes: Move the site to HTTPS; Add a responsive viewport meta tag; Add a descriptive <title> tag.",
+    "primaryEmail": null,
+    "primaryPhone": null,
+    "socialCount": 0,
+    "socialProfiles": [],
+    "topOpportunity": "Move the site to HTTPS",
+    "opportunityCount": 19,
+    "scoreBreakdown": {
+      "contactabilityScore": 0,
+      "opportunityScore": 40,
+      "baselineScore": 6,
+      "total": 46
+    },
+    "seo": {
+      "title": "",
+      "titleLength": 0,
+      "metaDescription": "",
+      "metaDescriptionLength": 0,
+      "h1": [
+        "Welcome to our shop",
+        "Best prices"
+      ],
+      "h1Count": 2,
+      "viewport": null,
+      "hasViewport": false,
+      "viewportResponsive": false,
+      "canonical": null,
+      "ogImage": null,
+      "ogTitle": null,
+      "ogDescription": null,
+      "twitterCard": null,
+      "lang": null,
+      "metaRobots": null,
+      "noindex": false,
+      "jsonLd": {
+        "count": 0,
+        "validCount": 0,
+        "invalidCount": 0,
+        "types": [],
+        "hasLocalBusinessSchema": false,
+        "hasOrganizationSchema": false
+      },
+      "imagesCount": 1,
+      "imagesMissingAlt": 1,
+      "internalLinks": 0,
+      "externalLinks": 0
+    },
+    "security": {
+      "https": false,
+      "hsts": false,
+      "contentSecurityPolicy": false,
+      "xContentTypeOptions": false,
+      "xFrameOptions": false,
+      "referrerPolicy": false,
+      "server": null
+    },
+    "contacts": {
+      "emails": [],
+      "phones": [],
+      "socials": {
+        "instagram": [],
+        "facebook": [],
+        "linkedin": [],
+        "youtube": [],
+        "x": [],
+        "tiktok": []
+      },
+      "socialProfiles": [],
+      "socialCount": 0,
+      "hasContactForm": false,
+      "hasNewsletterForm": false,
+      "contactForms": 0,
+      "newsletterForms": 0
+    },
+    "robotsTxt": {
+      "url": "http://127.0.0.1:36809/robots.txt",
+      "exists": false,
+      "statusCode": 404,
+      "allowsHomepage": true,
+      "matchedRule": null,
+      "sitemaps": []
+    },
+    "sitemap": {
+      "url": "http://127.0.0.1:36809/sitemap.xml",
+      "exists": false,
+      "statusCode": 404,
+      "type": null,
+      "urlCount": 0
+    },
+    "pagesAudited": [
+      {
+        "url": "http://127.0.0.1:36809/poor",
+        "role": "homepage",
+        "statusCode": 200,
+        "responseTimeMs": 2,
+        "ok": true
+      }
+    ],
+    "redirectChain": [],
+    "warnings": [
+      {
+        "code": "no-https",
+        "severity": "high",
+        "message": "Site is served over plain HTTP (no TLS)."
+      },
+      {
+        "code": "missing-title",
+        "severity": "high",
+        "message": "Missing <title> tag."
+      },
+      {
+        "code": "missing-meta-description",
+        "severity": "high",
+        "message": "Missing <meta name=\"description\">."
+      },
+      {
+        "code": "multiple-h1",
+        "severity": "low",
+        "message": "Page has 2 <h1> headings (use one)."
+      },
+      {
+        "code": "missing-viewport",
+        "severity": "high",
+        "message": "Missing <meta name=\"viewport\"> — not mobile-friendly."
+      },
+      {
+        "code": "missing-canonical",
+        "severity": "medium",
+        "message": "Missing canonical link."
+      },
+      {
+        "code": "missing-og-image",
+        "severity": "medium",
+        "message": "Missing og:image (social share preview)."
+      },
+      {
+        "code": "missing-json-ld",
+        "severity": "medium",
+        "message": "No JSON-LD structured data found."
+      },
+      {
+        "code": "missing-csp",
+        "severity": "low",
+        "message": "Content-Security-Policy header not set."
+      },
+      {
+        "code": "missing-x-content-type-options",
+        "severity": "low",
+        "message": "X-Content-Type-Options header not set."
+      },
+      {
+        "code": "missing-lang",
+        "severity": "low",
+        "message": "<html lang=\"...\"> attribute missing."
+      },
+      {
+        "code": "images-missing-alt",
+        "severity": "low",
+        "message": "1 image(s) missing alt text."
+      },
+      {
+        "code": "no-email",
+        "severity": "high",
+        "message": "No public business email found."
+      },
+      {
+        "code": "no-phone",
+        "severity": "medium",
+        "message": "No public phone number found."
+      },
+      {
+        "code": "no-social",
+        "severity": "low",
+        "message": "No social profile links found."
+      },
+      {
+        "code": "no-contact-form",
+        "severity": "low",
+        "message": "No contact form found."
+      },
+      {
+        "code": "missing-robots-txt",
+        "severity": "low",
+        "message": "robots.txt not found."
+      },
+      {
+        "code": "missing-sitemap",
+        "severity": "low",
+        "message": "sitemap.xml not found."
+      },
+      {
+        "code": "no-contact-page",
+        "severity": "low",
+        "message": "No dedicated contact/about page link found."
+      }
+    ],
+    "opportunities": [
+      {
+        "code": "no-https",
+        "category": "security",
+        "priority": "high",
+        "impact": 14,
+        "title": "Move the site to HTTPS",
+        "detail": "The homepage is served over plain HTTP. Browsers show a \"Not secure\" warning and HTTPS is a confirmed ranking signal.",
+        "salesAngle": "No HTTPS: browsers flag the site as \"Not secure\" — offer an SSL install + 301 redirect migration."
+      },
+      {
+        "code": "missing-viewport",
+        "category": "mobile",
+        "priority": "high",
+        "impact": 12,
+        "title": "Add a responsive viewport meta tag",
+        "detail": "No <meta name=\"viewport\"> found. Phones render the desktop layout zoomed out, which fails mobile-first indexing and drives visitors away.",
+        "salesAngle": "Not mobile-friendly (viewport missing) — lead with a responsive redesign offer."
+      },
+      {
+        "code": "missing-title",
+        "category": "seo",
+        "priority": "high",
+        "impact": 10,
+        "title": "Add a descriptive <title> tag",
+        "detail": "No title tag was found; Google shows a different headline and the site loses brand + keyword visibility.",
+        "salesAngle": "No page title — a quick SEO win to open the conversation with."
+      },
+      {
+        "code": "missing-meta-description",
+        "category": "seo",
+        "priority": "high",
+        "impact": 8,
+        "title": "Write a meta description",
+        "detail": "No meta description was found; Google writes its own snippet, which usually lowers click-through rate.",
+        "salesAngle": "No meta description — Google is inventing their search snippet; quick SEO copywriting win."
+      },
+      {
+        "code": "missing-json-ld",
+        "category": "seo",
+        "priority": "medium",
+        "impact": 8,
+        "title": "Add LocalBusiness JSON-LD structured data",
+        "detail": "No schema.org JSON-LD found. LocalBusiness markup (name, address, phone, hours) feeds Google rich results, local ranking signals and AI answer engines.",
+        "salesAngle": "No structured data: pitch LocalBusiness schema + Google Business Profile alignment."
+      },
+      {
+        "code": "no-email",
+        "category": "conversion",
+        "priority": "medium",
+        "impact": 5,
+        "title": "Add a visible business email address",
+        "detail": "No public email was found on the homepage or contact pages; visitors and B2B buyers have fewer ways to reach the business.",
+        "salesAngle": "No email visible — pitch a contact-path/conversion fix (reach this lead by phone or social)."
+      },
+      {
+        "code": "missing-canonical",
+        "category": "seo",
+        "priority": "medium",
+        "impact": 4,
+        "title": "Add a canonical link",
+        "detail": "No rel=\"canonical\" link; duplicate URLs (http/https, www, tracking parameters) can split ranking signals.",
+        "salesAngle": "Duplicate-content risk (no canonical) — technical SEO cleanup."
+      },
+      {
+        "code": "missing-og-image",
+        "category": "social",
+        "priority": "medium",
+        "impact": 4,
+        "title": "Add an og:image for link previews",
+        "detail": "No og:image meta tag; shared links on social and messaging apps show a blank preview.",
+        "salesAngle": "Links share with no image — social preview / Open Graph setup."
+      },
+      {
+        "code": "no-phone",
+        "category": "conversion",
+        "priority": "medium",
+        "impact": 4,
+        "title": "Show a clickable phone number (tel: link)",
+        "detail": "No phone number was found on the site; phone calls are the top conversion for local businesses.",
+        "salesAngle": "No phone number visible — conversion / click-to-call pitch."
+      },
+      {
+        "code": "no-social",
+        "category": "social",
+        "priority": "low",
+        "impact": 3,
+        "title": "Link social profiles from the website",
+        "detail": "No Instagram, Facebook, LinkedIn, YouTube, X or TikTok profile links were found.",
+        "salesAngle": "No social links — social media management add-on."
+      },
+      {
+        "code": "no-contact-form",
+        "category": "conversion",
+        "priority": "low",
+        "impact": 3,
+        "title": "Add a contact form",
+        "detail": "No contact form was found on the homepage or contact pages.",
+        "salesAngle": "No contact form — lead-capture conversion fix."
+      },
+      {
+        "code": "missing-sitemap",
+        "category": "seo",
+        "priority": "low",
+        "impact": 3,
+        "title": "Publish a sitemap.xml",
+        "detail": "No sitemap.xml found; search engines have a harder time discovering all pages.",
+        "salesAngle": "No sitemap — quick technical SEO deliverable."
+      },
+      {
+        "code": "multiple-h1",
+        "category": "seo",
+        "priority": "low",
+        "impact": 2,
+        "title": "Use a single H1 per page",
+        "detail": "Found 2 H1 headings; one clear headline is best practice.",
+        "salesAngle": "Heading structure needs cleanup — small on-page SEO fix."
+      },
+      {
+        "code": "missing-csp",
+        "category": "security",
+        "priority": "low",
+        "impact": 2,
+        "title": "Add a Content-Security-Policy header",
+        "detail": "No CSP header; adding one reduces script-injection and ad-script abuse risk.",
+        "salesAngle": "No security headers — bundle with a security hardening package."
+      },
+      {
+        "code": "images-missing-alt",
+        "category": "accessibility",
+        "priority": "low",
+        "impact": 2,
+        "title": "Add alt text to 1 image(s)",
+        "detail": "1 of 1 images have no alt attribute; alt text improves accessibility and image SEO.",
+        "salesAngle": "Images lack alt text — accessibility + image SEO cleanup."
+      },
+      {
+        "code": "missing-robots-txt",
+        "category": "seo",
+        "priority": "low",
+        "impact": 2,
+        "title": "Add a robots.txt with a sitemap reference",
+        "detail": "No robots.txt found; the site cannot point crawlers to its sitemap or control crawling.",
+        "salesAngle": "No robots.txt — tiny technical SEO fix."
+      },
+      {
+        "code": "no-contact-page",
+        "category": "conversion",
+        "priority": "low",
+        "impact": 2,
+        "title": "Add a dedicated contact page",
+        "detail": "No contact/about page was linked from the homepage.",
+        "salesAngle": "No contact page — small conversion/structure improvement."
+      },
+      {
+        "code": "missing-x-content-type-options",
+        "category": "security",
+        "priority": "low",
+        "impact": 1,
+        "title": "Add X-Content-Type-Options: nosniff",
+        "detail": "Browsers may MIME-sniff responses without this header.",
+        "salesAngle": "Basic security header missing — tiny add-on to a security package."
+      },
+      {
+        "code": "missing-lang",
+        "category": "accessibility",
+        "priority": "low",
+        "impact": 1,
+        "title": "Add a lang attribute to <html>",
+        "detail": "The page language is not declared, hurting screen readers and translation tools.",
+        "salesAngle": "Accessibility basics missing (lang) — small cleanup."
+      }
+    ],
+    "error": null,
+    "skipped": false,
+    "skipReason": null,
+    "chargeable": true,
+    "auditedAt": "2026-12-27T05:29:48.765Z",
+    "actorVersion": "0.1.0"
+  },
+  {
+    "url": "http://127.0.0.1:45053/broken",
+    "finalUrl": "http://127.0.0.1:45053/broken",
+    "domain": "127.0.0.1",
+    "auditStatus": "audited",
+    "ok": false,
+    "statusCode": 404,
+    "isHttps": false,
+    "responseTimeMs": 1,
+    "pageSizeBytes": 100,
+    "contentType": "text/html; charset=utf-8",
+    "title": "Not Found",
+    "metaDescription": null,
+    "leadScore": 43,
+    "leadGrade": "D",
+    "websiteHealthScore": 8,
+    "leadSummary": "No public contact channel found. Homepage returned HTTP 404.",
+    "primaryEmail": null,
+    "primaryPhone": null,
+    "socialCount": 0,
+    "socialProfiles": [],
+    "topOpportunity": "Fix the broken homepage (HTTP 404)",
+    "opportunityCount": 14,
+    "scoreBreakdown": {
+      "contactabilityScore": 0,
+      "opportunityScore": 40,
+      "baselineScore": 3,
+      "total": 43
+    },
+    "seo": {
+      "title": "Not Found",
+      "titleLength": 9,
+      "metaDescription": "",
+      "metaDescriptionLength": 0,
+      "h1": [
+        "404"
+      ],
+      "h1Count": 1,
+      "viewport": null,
+      "hasViewport": false,
+      "viewportResponsive": false,
+      "canonical": null,
+      "ogImage": null,
+      "ogTitle": null,
+      "ogDescription": null,
+      "twitterCard": null,
+      "lang": "en",
+      "metaRobots": null,
+      "noindex": false,
+      "jsonLd": {
+        "count": 0,
+        "validCount": 0,
+        "invalidCount": 0,
+        "types": [],
+        "hasLocalBusinessSchema": false,
+        "hasOrganizationSchema": false
+      },
+      "imagesCount": 0,
+      "imagesMissingAlt": 0,
+      "internalLinks": 0,
+      "externalLinks": 0
+    },
+    "security": {
+      "https": false,
+      "hsts": false,
+      "contentSecurityPolicy": false,
+      "xContentTypeOptions": false,
+      "xFrameOptions": false,
+      "referrerPolicy": false,
+      "server": null
+    },
+    "contacts": {
+      "emails": [],
+      "phones": [],
+      "socials": {
+        "instagram": [],
+        "facebook": [],
+        "linkedin": [],
+        "youtube": [],
+        "x": [],
+        "tiktok": []
+      },
+      "socialProfiles": [],
+      "socialCount": 0,
+      "hasContactForm": false,
+      "hasNewsletterForm": false,
+      "contactForms": 0,
+      "newsletterForms": 0
+    },
+    "robotsTxt": {
+      "url": "http://127.0.0.1:45053/robots.txt",
+      "exists": true,
+      "statusCode": 200,
+      "allowsHomepage": true,
+      "matchedRule": "Allow: /",
+      "sitemaps": [
+        "http://127.0.0.1:45053/sitemap.xml"
+      ]
+    },
+    "sitemap": {
+      "url": "http://127.0.0.1:45053/sitemap.xml",
+      "exists": true,
+      "statusCode": 200,
+      "type": "urlset",
+      "urlCount": 3
+    },
+    "pagesAudited": [
+      {
+        "url": "http://127.0.0.1:45053/broken",
+        "role": "homepage",
+        "statusCode": 404,
+        "responseTimeMs": 1,
+        "ok": false
+      }
+    ],
+    "redirectChain": [],
+    "warnings": [
+      {
+        "code": "http-error",
+        "severity": "high",
+        "message": "Homepage returned HTTP 404."
+      },
+      {
+        "code": "no-https",
+        "severity": "high",
+        "message": "Site is served over plain HTTP (no TLS)."
+      },
+      {
+        "code": "missing-meta-description",
+        "severity": "high",
+        "message": "Missing <meta name=\"description\">."
+      },
+      {
+        "code": "missing-viewport",
+        "severity": "high",
+        "message": "Missing <meta name=\"viewport\"> — not mobile-friendly."
+      },
+      {
+        "code": "missing-canonical",
+        "severity": "medium",
+        "message": "Missing canonical link."
+      },
+      {
+        "code": "missing-og-image",
+        "severity": "medium",
+        "message": "Missing og:image (social share preview)."
+      },
+      {
+        "code": "missing-json-ld",
+        "severity": "medium",
+        "message": "No JSON-LD structured data found."
+      },
+      {
+        "code": "missing-csp",
+        "severity": "low",
+        "message": "Content-Security-Policy header not set."
+      },
+      {
+        "code": "missing-x-content-type-options",
+        "severity": "low",
+        "message": "X-Content-Type-Options header not set."
+      },
+      {
+        "code": "no-email",
+        "severity": "high",
+        "message": "No public business email found."
+      },
+      {
+        "code": "no-phone",
+        "severity": "medium",
+        "message": "No public phone number found."
+      },
+      {
+        "code": "no-social",
+        "severity": "low",
+        "message": "No social profile links found."
+      },
+      {
+        "code": "no-contact-form",
+        "severity": "low",
+        "message": "No contact form found."
+      },
+      {
+        "code": "no-contact-page",
+        "severity": "low",
+        "message": "No dedicated contact/about page link found."
+      }
+    ],
+    "opportunities": [
+      {
+        "code": "http-error",
+        "category": "availability",
+        "priority": "high",
+        "impact": 15,
+        "title": "Fix the broken homepage (HTTP 404)",
+        "detail": "The page responded with HTTP 404; visitors see an error and search engines may drop the page.",
+        "salesAngle": "Their homepage is returning HTTP 404 right now — pitch an emergency fix or rebuild."
+      },
+      {
+        "code": "no-https",
+        "category": "security",
+        "priority": "high",
+        "impact": 14,
+        "title": "Move the site to HTTPS",
+        "detail": "The homepage is served over plain HTTP. Browsers show a \"Not secure\" warning and HTTPS is a confirmed ranking signal.",
+        "salesAngle": "No HTTPS: browsers flag the site as \"Not secure\" — offer an SSL install + 301 redirect migration."
+      },
+      {
+        "code": "missing-viewport",
+        "category": "mobile",
+        "priority": "high",
+        "impact": 12,
+        "title": "Add a responsive viewport meta tag",
+        "detail": "No <meta name=\"viewport\"> found. Phones render the desktop layout zoomed out, which fails mobile-first indexing and drives visitors away.",
+        "salesAngle": "Not mobile-friendly (viewport missing) — lead with a responsive redesign offer."
+      },
+      {
+        "code": "missing-meta-description",
+        "category": "seo",
+        "priority": "high",
+        "impact": 8,
+        "title": "Write a meta description",
+        "detail": "No meta description was found; Google writes its own snippet, which usually lowers click-through rate.",
+        "salesAngle": "No meta description — Google is inventing their search snippet; quick SEO copywriting win."
+      },
+      {
+        "code": "missing-json-ld",
+        "category": "seo",
+        "priority": "medium",
+        "impact": 8,
+        "title": "Add LocalBusiness JSON-LD structured data",
+        "detail": "No schema.org JSON-LD found. LocalBusiness markup (name, address, phone, hours) feeds Google rich results, local ranking signals and AI answer engines.",
+        "salesAngle": "No structured data: pitch LocalBusiness schema + Google Business Profile alignment."
+      },
+      {
+        "code": "no-email",
+        "category": "conversion",
+        "priority": "medium",
+        "impact": 5,
+        "title": "Add a visible business email address",
+        "detail": "No public email was found on the homepage or contact pages; visitors and B2B buyers have fewer ways to reach the business.",
+        "salesAngle": "No email visible — pitch a contact-path/conversion fix (reach this lead by phone or social)."
+      },
+      {
+        "code": "missing-canonical",
+        "category": "seo",
+        "priority": "medium",
+        "impact": 4,
+        "title": "Add a canonical link",
+        "detail": "No rel=\"canonical\" link; duplicate URLs (http/https, www, tracking parameters) can split ranking signals.",
+        "salesAngle": "Duplicate-content risk (no canonical) — technical SEO cleanup."
+      },
+      {
+        "code": "missing-og-image",
+        "category": "social",
+        "priority": "medium",
+        "impact": 4,
+        "title": "Add an og:image for link previews",
+        "detail": "No og:image meta tag; shared links on social and messaging apps show a blank preview.",
+        "salesAngle": "Links share with no image — social preview / Open Graph setup."
+      },
+      {
+        "code": "no-phone",
+        "category": "conversion",
+        "priority": "medium",
+        "impact": 4,
+        "title": "Show a clickable phone number (tel: link)",
+        "detail": "No phone number was found on the site; phone calls are the top conversion for local businesses.",
+        "salesAngle": "No phone number visible — conversion / click-to-call pitch."
+      },
+      {
+        "code": "no-social",
+        "category": "social",
+        "priority": "low",
+        "impact": 3,
+        "title": "Link social profiles from the website",
+        "detail": "No Instagram, Facebook, LinkedIn, YouTube, X or TikTok profile links were found.",
+        "salesAngle": "No social links — social media management add-on."
+      },
+      {
+        "code": "no-contact-form",
+        "category": "conversion",
+        "priority": "low",
+        "impact": 3,
+        "title": "Add a contact form",
+        "detail": "No contact form was found on the homepage or contact pages.",
+        "salesAngle": "No contact form — lead-capture conversion fix."
+      },
+      {
+        "code": "missing-csp",
+        "category": "security",
+        "priority": "low",
+        "impact": 2,
+        "title": "Add a Content-Security-Policy header",
+        "detail": "No CSP header; adding one reduces script-injection and ad-script abuse risk.",
+        "salesAngle": "No security headers — bundle with a security hardening package."
+      },
+      {
+        "code": "no-contact-page",
+        "category": "conversion",
+        "priority": "low",
+        "impact": 2,
+        "title": "Add a dedicated contact page",
+        "detail": "No contact/about page was linked from the homepage.",
+        "salesAngle": "No contact page — small conversion/structure improvement."
+      },
+      {
+        "code": "missing-x-content-type-options",
+        "category": "security",
+        "priority": "low",
+        "impact": 1,
+        "title": "Add X-Content-Type-Options: nosniff",
+        "detail": "Browsers may MIME-sniff responses without this header.",
+        "salesAngle": "Basic security header missing — tiny add-on to a security package."
+      }
+    ],
+    "error": null,
+    "skipped": false,
+    "skipReason": null,
+    "chargeable": true,
+    "auditedAt": "2026-12-27T05:29:48.766Z",
+    "actorVersion": "0.1.0"
+  },
+  {
+    "url": "http://127.0.0.1:45053/redirect",
+    "finalUrl": "http://127.0.0.1:45053/good",
+    "domain": "127.0.0.1",
+    "auditStatus": "audited",
+    "ok": true,
+    "statusCode": 200,
+    "isHttps": false,
+    "responseTimeMs": 1,
+    "pageSizeBytes": 1714,
+    "contentType": "text/html; charset=utf-8",
+    "title": "Kim Dental Clinic — Family Dentist in Uiwang",
+    "metaDescription": "Family and cosmetic dentistry in Uiwang: implants, braces and same-day appointments. Book online today.",
+    "leadScore": 71,
+    "leadGrade": "B",
+    "websiteHealthScore": 88,
+    "leadSummary": "Reachable via email (hello@kimdental.co.kr), phone (+82315550100), 3 social profile(s), contact form. Top fixes: Move the site to HTTPS.",
+    "primaryEmail": "hello@kimdental.co.kr",
+    "primaryPhone": "+82315550100",
+    "socialCount": 3,
+    "socialProfiles": [
+      "https://instagram.com/kimdental_clinic",
+      "https://facebook.com/kimdentalclinic",
+      "https://linkedin.com/company/kim-dental-clinic"
+    ],
+    "topOpportunity": "Move the site to HTTPS",
+    "opportunityCount": 1,
+    "scoreBreakdown": {
+      "contactabilityScore": 50,
+      "opportunityScore": 14,
+      "baselineScore": 7,
+      "total": 71
+    },
+    "seo": {
+      "title": "Kim Dental Clinic — Family Dentist in Uiwang",
+      "titleLength": 44,
+      "metaDescription": "Family and cosmetic dentistry in Uiwang: implants, braces and same-day appointments. Book online today.",
+      "metaDescriptionLength": 103,
+      "h1": [
+        "Family Dentistry in Uiwang"
+      ],
+      "h1Count": 1,
+      "viewport": "width=device-width, initial-scale=1",
+      "hasViewport": true,
+      "viewportResponsive": true,
+      "canonical": "http://127.0.0.1:45053/good",
+      "ogImage": "http://127.0.0.1:45053/img/clinic.jpg",
+      "ogTitle": "Kim Dental Clinic",
+      "ogDescription": "Family dentist in Uiwang",
+      "twitterCard": "summary_large_image",
+      "lang": "en",
+      "metaRobots": null,
+      "noindex": false,
+      "jsonLd": {
+        "count": 1,
+        "validCount": 1,
+        "invalidCount": 0,
+        "types": [
+          "Dentist",
+          "PostalAddress"
+        ],
+        "hasLocalBusinessSchema": true,
+        "hasOrganizationSchema": false
+      },
+      "imagesCount": 1,
+      "imagesMissingAlt": 0,
+      "internalLinks": 1,
+      "externalLinks": 3
+    },
+    "security": {
+      "https": false,
+      "hsts": true,
+      "contentSecurityPolicy": true,
+      "xContentTypeOptions": true,
+      "xFrameOptions": true,
+      "referrerPolicy": true,
+      "server": null
+    },
+    "contacts": {
+      "emails": [
+        "hello@kimdental.co.kr",
+        "contact@kimdental.co.kr"
+      ],
+      "phones": [
+        "+82315550100",
+        "0315550100",
+        "0315550199"
+      ],
+      "socials": {
+        "instagram": [
+          "https://instagram.com/kimdental_clinic"
+        ],
+        "facebook": [
+          "https://facebook.com/kimdentalclinic"
+        ],
+        "linkedin": [
+          "https://linkedin.com/company/kim-dental-clinic"
+        ],
+        "youtube": [],
+        "x": [],
+        "tiktok": []
+      },
+      "socialProfiles": [
+        "https://instagram.com/kimdental_clinic",
+        "https://facebook.com/kimdentalclinic",
+        "https://linkedin.com/company/kim-dental-clinic"
+      ],
+      "socialCount": 3,
+      "hasContactForm": true,
+      "hasNewsletterForm": false,
+      "contactForms": 1,
+      "newsletterForms": 0
+    },
+    "robotsTxt": {
+      "url": "http://127.0.0.1:45053/robots.txt",
+      "exists": true,
+      "statusCode": 200,
+      "allowsHomepage": true,
+      "matchedRule": "Allow: /",
+      "sitemaps": [
+        "http://127.0.0.1:45053/sitemap.xml"
+      ]
+    },
+    "sitemap": {
+      "url": "http://127.0.0.1:45053/sitemap.xml",
+      "exists": true,
+      "statusCode": 200,
+      "type": "urlset",
+      "urlCount": 3
+    },
+    "pagesAudited": [
+      {
+        "url": "http://127.0.0.1:45053/good",
+        "role": "homepage",
+        "statusCode": 200,
+        "responseTimeMs": 1,
+        "ok": true
+      },
+      {
+        "url": "http://127.0.0.1:45053/good/contact",
+        "role": "contact",
+        "statusCode": 200,
+        "responseTimeMs": 1,
+        "ok": true
+      }
+    ],
+    "redirectChain": [
+      {
+        "from": "http://127.0.0.1:45053/redirect",
+        "to": "http://127.0.0.1:45053/good",
+        "statusCode": 302
+      }
+    ],
+    "warnings": [
+      {
+        "code": "no-https",
+        "severity": "high",
+        "message": "Site is served over plain HTTP (no TLS)."
+      }
+    ],
+    "opportunities": [
+      {
+        "code": "no-https",
+        "category": "security",
+        "priority": "high",
+        "impact": 14,
+        "title": "Move the site to HTTPS",
+        "detail": "The homepage is served over plain HTTP. Browsers show a \"Not secure\" warning and HTTPS is a confirmed ranking signal.",
+        "salesAngle": "No HTTPS: browsers flag the site as \"Not secure\" — offer an SSL install + 301 redirect migration."
+      }
+    ],
+    "error": null,
+    "skipped": false,
+    "skipReason": null,
+    "chargeable": true,
+    "auditedAt": "2026-12-27T05:29:48.768Z",
+    "actorVersion": "0.1.0"
+  },
+  {
+    "url": "http://127.0.0.1:41651/good",
+    "finalUrl": "http://127.0.0.1:41651/good",
+    "domain": "127.0.0.1",
+    "auditStatus": "skipped",
+    "ok": false,
+    "statusCode": null,
+    "isHttps": false,
+    "responseTimeMs": null,
+    "pageSizeBytes": null,
+    "contentType": null,
+    "title": null,
+    "metaDescription": null,
+    "leadScore": 0,
+    "leadGrade": "F",
+    "websiteHealthScore": null,
+    "leadSummary": "Skipped: robots.txt disallows crawling this URL.",
+    "primaryEmail": null,
+    "primaryPhone": null,
+    "socialCount": 0,
+    "socialProfiles": [],
+    "topOpportunity": null,
+    "opportunityCount": 0,
+    "scoreBreakdown": {
+      "contactabilityScore": 0,
+      "opportunityScore": 0,
+      "baselineScore": 0,
+      "total": 0
+    },
+    "seo": null,
+    "security": null,
+    "contacts": null,
+    "robotsTxt": {
+      "url": "http://127.0.0.1:41651/robots.txt",
+      "exists": true,
+      "statusCode": 200,
+      "allowsHomepage": false,
+      "matchedRule": "Disallow: /",
+      "sitemaps": []
+    },
+    "sitemap": null,
+    "pagesAudited": [],
+    "redirectChain": [],
+    "warnings": [],
+    "opportunities": [],
+    "error": null,
+    "skipped": true,
+    "skipReason": "robots_disallowed",
+    "chargeable": false,
+    "auditedAt": "2026-12-27T05:29:48.772Z",
+    "actorVersion": "0.1.0"
+  },
+  {
+    "url": "http://127.0.0.1:45053/slow?ms=3000",
+    "finalUrl": null,
+    "domain": "127.0.0.1",
+    "auditStatus": "error",
+    "ok": false,
+    "statusCode": null,
+    "isHttps": false,
+    "responseTimeMs": null,
+    "pageSizeBytes": null,
+    "contentType": null,
+    "title": null,
+    "metaDescription": null,
+    "leadScore": 0,
+    "leadGrade": "F",
+    "websiteHealthScore": null,
+    "leadSummary": "Audit failed (TIMEOUT): Request timed out after 300 ms",
+    "primaryEmail": null,
+    "primaryPhone": null,
+    "socialCount": 0,
+    "socialProfiles": [],
+    "topOpportunity": null,
+    "opportunityCount": 0,
+    "scoreBreakdown": {
+      "contactabilityScore": 0,
+      "opportunityScore": 0,
+      "baselineScore": 0,
+      "total": 0
+    },
+    "seo": null,
+    "security": null,
+    "contacts": null,
+    "robotsTxt": {
+      "url": "http://127.0.0.1:45053/robots.txt",
+      "exists": true,
+      "statusCode": 200,
+      "allowsHomepage": true,
+      "matchedRule": "Allow: /",
+      "sitemaps": [
+        "http://127.0.0.1:45053/sitemap.xml"
+      ]
+    },
+    "sitemap": null,
+    "pagesAudited": [],
+    "redirectChain": [],
+    "warnings": [],
+    "opportunities": [],
+    "error": {
+      "code": "TIMEOUT",
+      "message": "Request timed out after 300 ms"
+    },
+    "skipped": false,
+    "skipReason": null,
+    "chargeable": false,
+    "auditedAt": "2026-12-27T05:29:48.775Z",
+    "actorVersion": "0.1.0"
+  },
+  {
+    "url": "http://169.254.169.254/latest/meta-data/",
+    "finalUrl": null,
+    "domain": "169.254.169.254",
+    "auditStatus": "error",
+    "ok": false,
+    "statusCode": null,
+    "isHttps": false,
+    "responseTimeMs": null,
+    "pageSizeBytes": null,
+    "contentType": null,
+    "title": null,
+    "metaDescription": null,
+    "leadScore": 0,
+    "leadGrade": "F",
+    "websiteHealthScore": null,
+    "leadSummary": "Audit failed (SSRF_BLOCKED): Blocked non-public address 169.254.169.254 (link-local / cloud metadata) for 169.254.169.254",
+    "primaryEmail": null,
+    "primaryPhone": null,
+    "socialCount": 0,
+    "socialProfiles": [],
+    "topOpportunity": null,
+    "opportunityCount": 0,
+    "scoreBreakdown": {
+      "contactabilityScore": 0,
+      "opportunityScore": 0,
+      "baselineScore": 0,
+      "total": 0
+    },
+    "seo": null,
+    "security": null,
+    "contacts": null,
+    "robotsTxt": null,
+    "sitemap": null,
+    "pagesAudited": [],
+    "redirectChain": [],
+    "warnings": [],
+    "opportunities": [],
+    "error": {
+      "code": "SSRF_BLOCKED",
+      "message": "Blocked non-public address 169.254.169.254 (link-local / cloud metadata) for 169.254.169.254"
+    },
+    "skipped": false,
+    "skipReason": null,
+    "chargeable": false,
+    "auditedAt": "2026-12-27T05:29:49.078Z",
+    "actorVersion": "0.1.0"
+  }
+]

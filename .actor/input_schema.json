@@ -1,0 +1,69 @@
+{
+  "title": "Local Business Website Audit input",
+  "description": "Paste the websites of local businesses (your own clients or prospects). The Actor audits each homepage (plus one linked Contact/About page by default) for SEO, mobile, security and contactability, extracts the public business contacts and social profiles the business itself publishes, and scores every site 0-100 as a sales lead with concrete improvement opportunities. No proxies, API keys or Google scraping.",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "startUrls": {
+      "title": "Website URLs to audit",
+      "type": "array",
+      "description": "Homepage URLs of local businesses. Each URL produces one dataset item. Try it right away with the prefilled example URL — it is a real, working website.",
+      "editor": "requestListSources",
+      "prefill": [
+        {
+          "url": "https://example.com"
+        }
+      ],
+      "example": [
+        {
+          "url": "https://example.com"
+        }
+      ]
+    },
+    "maxContactPages": {
+      "sectionCaption": "Crawl & safety settings",
+      "sectionDescription": "Safe defaults are pre-set. Only public pages are fetched; private/loopback addresses are blocked (SSRF guard), responses are size-capped and every request has a timeout.",
+      "title": "Contact/About pages per site",
+      "type": "integer",
+      "description": "How many linked Contact/About pages to check per website for public business contacts and forms (0 = homepage only).",
+      "default": 1,
+      "minimum": 0,
+      "maximum": 3
+    },
+    "respectRobotsTxt": {
+      "title": "Respect robots.txt",
+      "type": "boolean",
+      "description": "When enabled (default), a URL disallowed by the site's robots.txt is skipped and reported with auditStatus = \"skipped\" (not charged).",
+      "default": true
+    },
+    "requestTimeoutSecs": {
+      "title": "Request timeout (seconds)",
+      "type": "integer",
+      "description": "Maximum time for each request (redirects included). Sites that do not answer in time are reported as a TIMEOUT error (not charged).",
+      "default": 15,
+      "minimum": 3,
+      "maximum": 60,
+      "unit": "seconds"
+    },
+    "maxResponseKb": {
+      "title": "Max response size (KB)",
+      "type": "integer",
+      "description": "Responses larger than this are truncated before analysis, protecting memory and keeping runs fast.",
+      "default": 2048,
+      "minimum": 64,
+      "maximum": 10240,
+      "unit": "KB"
+    },
+    "maxConcurrency": {
+      "title": "Max concurrent sites",
+      "type": "integer",
+      "description": "Number of websites audited in parallel. Keep it at 3-5 to stay polite to small business servers.",
+      "default": 5,
+      "minimum": 1,
+      "maximum": 20
+    }
+  },
+  "required": [
+    "startUrls"
+  ]
+}

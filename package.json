@@ -1,0 +1,21 @@
+{
+  "name": "apify-local-business-website-audit",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Apify Actor: Local Business Website Audit + Contact/Social Lead Qualifier. SEO, mobile, security and contactability audit with 0-100 lead score.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "main": "src/main.js",
+  "scripts": {
+    "start": "node src/main.js",
+    "test": "node --test --test-reporter=spec \"test/*.test.js\"",
+    "sample": "node scripts/generate-sample.js"
+  },
+  "dependencies": {
+    "apify": "^3.8.0",
+    "cheerio": "^1.0.0"
+  }
+}
