@@ -6,12 +6,14 @@
     "dataset": {
       "title": "Website audit & lead records (dataset)",
       "description": "One item per website: SEO/mobile/security audit, public contacts & social profiles, 0-100 lead score and improvement opportunities.",
-      "template": "{{links.apiDefaultDatasetUrl}}/items"
+      "template": "{{links.apiDefaultDatasetUrl}}/items",
+      "type": "string"
     },
     "summary": {
       "title": "Run summary (key-value store: SUMMARY)",
       "description": "Totals for the run: audited/skipped/failed counts, charged events and free-tier usage.",
-      "template": "{{links.apiDefaultKeyValueStoreUrl}}/records/SUMMARY"
+      "template": "{{links.apiDefaultKeyValueStoreUrl}}/records/SUMMARY",
+      "type": "string"
     }
   }
 }
