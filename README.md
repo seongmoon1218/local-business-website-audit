@@ -1,5 +1,19 @@
 # Local Business Website Audit + Contact & Social Lead Qualifier
 
+[![▶ Try for free on Apify](https://img.shields.io/badge/%E2%96%B6%20Try%20for%20free%20on%20Apify-2f7d32?style=for-the-badge&logo=apify&logoColor=white)](https://apify.com/feedtools-kr/local-business-website-audit)
+[![Price — $0.004/site](https://img.shields.io/badge/price-%240.004%2Fsite-blue?style=flat-square)](https://apify.com/feedtools-kr/local-business-website-audit)
+[![Free plan — first 25 sites free](https://img.shields.io/badge/free%20plan-first%2025%20sites%20free-brightgreen?style=flat-square)](https://apify.com/feedtools-kr/local-business-website-audit)
+
+**▶ Try for free on Apify: https://apify.com/feedtools-kr/local-business-website-audit** — first 25 audited sites free for Apify free-plan users, then **$0.004/site**. The demo input is prefilled with `https://example.com`.
+
+## Related Tools (by FeedTools)
+
+- **[Product Feed Validator & Auto-Fix (Google Merchant / Meta)](https://apify.com/feedtools-kr/product-feed-validator)** — validate CSV/TSV/JSON product feeds against 34 Google Merchant Center / Meta rules and auto-fix safe formatting errors. Also on [RapidAPI](https://rapidapi.com/seongmoon1218/api/product-feed-validator1).
+- **[Shopify & WooCommerce Catalog Auditor](https://apify.com/feedtools-kr/shopify-woocommerce-catalog-auditor)** — audit public Shopify/WooCommerce catalogs for data quality, SEO, policies and price/stock changes.
+- **[Local Business Website Audit](https://apify.com/feedtools-kr/local-business-website-audit)** — this Actor: SEO, mobile, security and contactability audit with a 0–100 lead score.
+
+**Published demo tasks:** [Audit example.com](https://apify.com/feedtools-kr/local-business-website-audit/examples/audit-example-com-free-lead-seo-demo) · [4-product Google Merchant feed](https://apify.com/feedtools-kr/product-feed-validator/examples/google-merchant-center-4-product-demo-validation) · [Allbirds Shopify catalog](https://apify.com/feedtools-kr/shopify-woocommerce-catalog-auditor/examples/allbirds-shopify-catalog-health-demo)
+
 **Audit local business websites for SEO, mobile, security and contactability problems — extract the public business email, phone and social profiles — and get a 0–100 Lead Quality Score with ready-to-send improvement opportunities.**
 
 Turn a list of local business URLs (restaurants, dentists, salons, contractors, clinics, shops, agencies…) into a prioritized sales lead list for web-design, SEO, local-marketing and security offers. No Google Maps scraping, no proxies, no API keys, no login — just the public websites you point it at.
